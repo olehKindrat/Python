@@ -1,0 +1,119 @@
+[
+  {
+    "number": 1,
+    "timestamp": "212432_130",
+    "action": "page_load",
+    "file": "screenshots/session_20260626_212423/01_212432_130_page_load.png",
+    "element": "Sign-in page loaded",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86"
+  },
+  {
+    "number": 2,
+    "timestamp": "212432_783",
+    "action": "before_click",
+    "file": "screenshots/session_20260626_212423/02_212432_783_before_click.png",
+    "element": "Sign Up link",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86"
+  },
+  {
+    "number": 3,
+    "timestamp": "212432_897",
+    "action": "page_load",
+    "file": "screenshots/session_20260626_212423/03_212432_897_page_load.png",
+    "element": "Navigated to sign-up form",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 4,
+    "timestamp": "212432_953",
+    "action": "page_load",
+    "file": "screenshots/session_20260626_212423/04_212432_953_page_load.png",
+    "element": "Selector loaded: form",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 5,
+    "timestamp": "212434_346",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/05_212434_346_after_fill.png",
+    "element": "input[name='firstName']",
+    "value": "Robert",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 6,
+    "timestamp": "212434_393",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/06_212434_393_after_fill.png",
+    "element": "input[name='lastName']",
+    "value": "Warner",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 7,
+    "timestamp": "212434_441",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/07_212434_441_after_fill.png",
+    "element": "input[name='username']",
+    "value": "robertosmith@example.org",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 8,
+    "timestamp": "212434_490",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/08_212434_490_after_fill.png",
+    "element": "input[name='phone']",
+    "value": "(341)321-4065",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 9,
+    "timestamp": "212434_546",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/09_212434_546_after_fill.png",
+    "element": "input[name='password']",
+    "value": "Asme2026!",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 10,
+    "timestamp": "212434_610",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/10_212434_610_after_fill.png",
+    "element": "input[name='passwordConfirm']",
+    "value": "Asme2026!",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 11,
+    "timestamp": "212434_696",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/11_212434_696_after_fill.png",
+    "element": "input[name='addressLine1']",
+    "value": "10281 Michael Springs Apt. 621",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 12,
+    "timestamp": "212434_737",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/12_212434_737_after_fill.png",
+    "element": "input[name='city']",
+    "value": "Pamelafort",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  },
+  {
+    "number": 13,
+    "timestamp": "212444_850",
+    "action": "after_fill",
+    "file": "screenshots/session_20260626_212423/13_212444_850_after_fill.png",
+    "element": "input[name='postalCode']",
+    "value": "68378",
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_651a1a14-a9de-4390-8d0b-f70e51717a86&expId=default"
+  }
+]

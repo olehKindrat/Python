@@ -1,0 +1,3 @@
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:103 Could not select state 'Mississippi': Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("div.slds-combobox.slds-is-open, div.slds-dropdown-trigger.slds-is-open").first.locator("lightning-base-combobox-item[data-value='Mi']:has-text('Mississippi')").first to be visible

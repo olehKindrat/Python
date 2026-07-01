@@ -1,0 +1,11 @@
+[
+  {
+    "number": 1,
+    "timestamp": "132659_032",
+    "action": "page_load",
+    "file": "screenshots/session_20260622_132650/01_132659_032_page_load.png",
+    "element": "Sign-in page loaded",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_7085264e-1ca2-40fb-9933-dd947c0d6f72"
+  }
+]

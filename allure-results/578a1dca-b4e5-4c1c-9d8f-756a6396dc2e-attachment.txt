@@ -1,0 +1,3 @@
+[Screenshot 1] page_load: screenshots/session_20260627_130555/01_130557_130_page_load.png
+[Screenshot 2] before_click: screenshots/session_20260627_130555/02_130557_254_before_click.png
+[Screenshot 1] page_load: screenshots/session_20260627_130555/01_130603_485_page_load.png

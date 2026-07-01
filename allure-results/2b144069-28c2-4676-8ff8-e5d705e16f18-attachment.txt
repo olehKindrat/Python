@@ -1,0 +1,4 @@
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:98 Could not select state 'Massachusetts': Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("div[role='listbox']").first to be visible
+    23 × locator resolved to hidden <div role="listbox" lwc-4kb6kaqheak="" part="dropdown overlay" id="dropdown-element-37" data-dropdown-element="" class="slds-listbox slds-listbox_vertical slds-dropdown slds-dropdown_fluid slds-dropdown_left"></div>

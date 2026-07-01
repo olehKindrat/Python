@@ -1,0 +1,1 @@
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:203 Signup completion wait failed: 'SignUpPage' object has no attribute 'verify_username_displayed'

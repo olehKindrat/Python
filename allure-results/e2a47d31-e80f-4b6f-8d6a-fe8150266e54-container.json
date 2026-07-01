@@ -1,0 +1,1 @@
+{"uuid": "2c1222ff-792e-4abe-a70a-d8e10270fc4c", "children": ["bdbf8b06-6603-4b88-b35d-2cc47bc2a128"], "befores": [{"name": "output_path", "status": "passed", "start": 1782505973026, "stop": 1782505973026}], "afters": [{"name": "output_path::<lambda>", "start": 1782506096139}], "start": 1782505973026, "stop": 1782506096139}

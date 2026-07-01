@@ -1,0 +1,90 @@
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:180 Signup completion failed: Locator expected to be visible
+Actual value: - img "The American Society of Mechanical Engineers - Setting the Standard"
+- link "Back to Previous Page":
+  - /url: "#-11"
+  - text: 
+- heading "Create New ASME Account" [level=1]
+- text: Please fill out the information below.
+- heading "Contact Information" [level=5]
+- textbox "*First Name":
+  - /placeholder: First Name
+  - text: Thomas
+- textbox "*":
+  - /placeholder: Last Name
+  - text: Petersen
+- textbox "*":
+  - /placeholder: Email
+  - text: patricksmith@example.com
+- textbox:
+  - /placeholder: Phone
+  - text: (886)397-6934
+- text: 
+- textbox "*":
+  - /placeholder: Password
+  - text: Asme2026!
+- text: 
+- textbox "*":
+  - /placeholder: Confirm Password
+  - text: Asme2026!
+- progressbar
+- progressbar "Progress Bar": Progress 63%
+- text: Length | abc | ABC | 123 | @#$*!? | Strength
+- list:
+  - listitem:
+    - heading "ASME Password Policy" [level=2]:
+      - button "ASME Password Policy"
+- heading "Address" [level=5]
+- radio "Home" [checked]
+- text: Home
+- radio "Company"
+- text: Company
+- radio "University"
+- text: University
+- combobox "*": United States of America
+- status
+- textbox "*":
+  - /placeholder: Address Line 1
+  - text: 99455 Newman Lights
+- textbox:
+  - /placeholder: Address Line 2
+- textbox "*":
+  - /placeholder: City
+  - text: East Lauraberg
+- combobox "*": South Dakota
+- status
+- textbox "*":
+  - /placeholder: Postal Code
+  - text: "20210"
+- button "Sign Up"
+- text: Already have an account?
+- heading "Log in here" [level=5]:
+  - link "Log in here":
+    - /url: "#-11"
+    - strong: Log in here
+- document:
+  - button "Close"
+  - strong: Suggested Address
+  - text: 99455 Newman Lights Washington, DC 20210-0001
+  - strong: Submitted Address
+  - text: 99455 Newman Lights East Lauraberg, SD 20210
+  - link "Edit Address":
+    - /url: "#-11"
+  - text: We have reformated your address to conform to postal delivery standards. Which address would you like to use.
+  - button "Use Suggested"
+  - button "Use Submitted"
+- text: Your email information is used either to identify or to set up your customer account and for order confirmations. ASME does not sell your email address to third parties. If you would like more information please see our privacy policy.
+- strong: Questions? Contact Customer Care.
+- text: "Email:"
+- link "customercare@asme.org":
+  - /url: mailto:customercare@asme.org
+- text: "Phone:"
+- link "(800) 843-2763":
+  - /url: tel:(800) 843-2763
+- text: or
+- link "(646) 616-3100":
+  - /url: tel:(646) 616-3100
+- text: "Fax: (973) 882-1717 Register"
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" with timeout 60000ms
+  - waiting for locator("a#username")

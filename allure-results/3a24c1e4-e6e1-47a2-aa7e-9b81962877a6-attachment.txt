@@ -1,0 +1,8 @@
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:127 Could not select state 'TN': Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("[role='option']:has-text('TN')") to be visible
+
+[31m[1mERROR   [0m pages.signup_page:signup_page.py:202 Signup completion wait failed: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/qa12.asme.org/**" until 'load'
+============================================================

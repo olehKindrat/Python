@@ -1,0 +1,24 @@
+[Screenshot 1] page_load: screenshots/session_20260626_234437/01_234438_916_page_load.png
+[Screenshot 2] before_click: screenshots/session_20260626_234437/02_234439_059_before_click.png
+[Screenshot 1] page_load: screenshots/session_20260626_234437/01_234443_736_page_load.png
+[Screenshot 2] before_click: screenshots/session_20260626_234437/02_234443_794_before_click.png
+[Screenshot 3] page_load: screenshots/session_20260626_234437/03_234444_112_page_load.png
+[Screenshot 4] page_load: screenshots/session_20260626_234437/04_234445_452_page_load.png
+[Screenshot 5] after_fill: screenshots/session_20260626_234437/05_234445_516_after_fill.png
+[Screenshot 6] after_fill: screenshots/session_20260626_234437/06_234445_589_after_fill.png
+[Screenshot 7] after_fill: screenshots/session_20260626_234437/07_234445_641_after_fill.png
+[Screenshot 8] after_fill: screenshots/session_20260626_234437/08_234445_692_after_fill.png
+[Screenshot 9] after_fill: screenshots/session_20260626_234437/09_234445_747_after_fill.png
+[Screenshot 10] after_fill: screenshots/session_20260626_234437/10_234445_810_after_fill.png
+[Screenshot 11] after_fill: screenshots/session_20260626_234437/11_234445_916_after_fill.png
+[Screenshot 12] after_fill: screenshots/session_20260626_234437/12_234445_972_after_fill.png
+[Screenshot 13] after_fill: screenshots/session_20260626_234437/13_234447_124_after_fill.png
+Screenshots log saved: screenshots/session_20260626_234437/screenshots_log.json
+[Screenshot 14] before_click: screenshots/session_20260626_234437/14_234447_165_before_click.png
+[Screenshot 15] page_load: screenshots/session_20260626_234437/15_234447_250_page_load.png
+
+>>> Navigating to: https://qa12.asme.org/codes-standards/find-codes-standards/b161-b16-1-autotest-new-parent-book-codes-standards-pdf-final/2025/pdf
+>>> Current URL after goto: https://qa12.asme.org/codes-standards/find-codes-standards/b161-b16-1-autotest-new-parent-book-codes-standards-pdf-final/2025/pdf
+[Screenshot 3] page_load: screenshots/session_20260626_234437/03_234602_696_page_load.png
+[Screenshot 1] before_click: screenshots/session_20260626_234437/01_234602_766_before_click.png
+[Screenshot 2] page_load: screenshots/session_20260626_234437/02_234602_873_page_load.png

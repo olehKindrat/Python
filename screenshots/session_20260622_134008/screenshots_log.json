@@ -1,0 +1,38 @@
+[
+  {
+    "number": 1,
+    "timestamp": "134015_075",
+    "action": "page_load",
+    "file": "screenshots/session_20260622_134008/01_134015_075_page_load.png",
+    "element": "Sign-in page loaded",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_76f6153b-15cf-4338-ade3-adacf5584cff"
+  },
+  {
+    "number": 2,
+    "timestamp": "134018_147",
+    "action": "before_click",
+    "file": "screenshots/session_20260622_134008/02_134018_147_before_click.png",
+    "element": "Sign Up link",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_76f6153b-15cf-4338-ade3-adacf5584cff"
+  },
+  {
+    "number": 3,
+    "timestamp": "134048_197",
+    "action": "before_click",
+    "file": "screenshots/session_20260622_134008/03_134048_197_before_click.png",
+    "element": "Sign up text link",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/?ec=302&inst=Su&startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_76f6153b-15cf-4338-ade3-adacf5584cff"
+  },
+  {
+    "number": 4,
+    "timestamp": "134048_296",
+    "action": "page_load",
+    "file": "screenshots/session_20260622_134008/04_134048_296_page_load.png",
+    "element": "Navigated to sign-up form",
+    "value": null,
+    "url": "https://signin-qa.asme.org/s/login/SelfRegister?startURL=%2Fidp%2Flogin%3Fapp%3D0sp4x000000k9j7%26RelayState%3D%252F%26binding%3DHttpPost%26inresponseto%3D_76f6153b-15cf-4338-ade3-adacf5584cff&expId=default"
+  }
+]

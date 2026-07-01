@@ -1,0 +1,8 @@
+[1m[31mERROR   [0m pages.signup_page:signup_page.py:123 Could not select state 'New Jersey': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("div[role='listbox']").nth(1).locator("li:has-text('New Jersey')").first
+
+[1m[31mERROR   [0m pages.signup_page:signup_page.py:197 Signup completion wait failed: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/qa12.asme.org/**" until 'load'
+============================================================

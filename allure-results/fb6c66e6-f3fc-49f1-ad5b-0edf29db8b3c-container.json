@@ -1,0 +1,1 @@
+{"uuid": "5f6358c7-b2ac-43f7-913c-3524639d6132", "children": ["a3594666-5e10-4bf0-b726-f530e3547210"], "befores": [{"name": "device", "status": "passed", "start": 1782486114832, "stop": 1782486114832}], "afters": [{"name": "device::<lambda>", "start": 1782486155710}], "start": 1782486114831, "stop": 1782486155710}

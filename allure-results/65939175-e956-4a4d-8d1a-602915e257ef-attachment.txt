@@ -1,0 +1,9 @@
+[1m[31mERROR   [0m pages.signup_page:signup_page.py:137 Could not select state 'CO': Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("li:has-text('CO')") to be visible
+    23 × locator resolved to 5 elements. Proceeding with the first one: <li c-asmeregistrationlwc_asmeregistrationlwc="">Must contain 1 or more lowercase characters</li>
+
+[1m[31mERROR   [0m pages.signup_page:signup_page.py:213 Signup completion wait failed: Timeout 60000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "**/qa12.asme.org/**" until 'load'
+============================================================

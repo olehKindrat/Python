@@ -1,0 +1,3 @@
+[1m[31mERROR   [0m pages.signup_page:signup_page.py:102 Could not select state 'DC': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name='state']").first

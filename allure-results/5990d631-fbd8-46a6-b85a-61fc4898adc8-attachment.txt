@@ -1,0 +1,4 @@
+
+>>> Navigating to: https://qa12.asme.org/codes-standards/find-codes-standards/b161-b16-1-autotest-new-parent-book-codes-standards-pdf-final/2025/pdf
+>>> Current URL before product open: https://qa12.asme.org/
+>>> Current URL after goto: https://qa12.asme.org/

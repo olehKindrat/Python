@@ -1,0 +1,1 @@
+[33mWARNING [0m pages.signup_page:signup_page.py:219 Registration form is still visible before signup completion check.
